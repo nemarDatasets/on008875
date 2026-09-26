@@ -1,0 +1,10 @@
+{
+  "Name": "Resting-state EEG in Parkinson's disease and controls",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "raw",
+  "Authors": [
+    "Simin J. Visser",
+    "Nandakumar S. Narayanan",
+    "Ergun Y. Uc"
+  ]
+}

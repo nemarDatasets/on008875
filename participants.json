@@ -1,0 +1,10 @@
+{
+  "group": {
+    "Description": "Study cohort",
+    "Levels": {
+      "PD": "Parkinson disease cohort",
+      "Control": "Control cohort",
+      "DBS": "Deep brain stimulation cohort"
+    }
+  }
+}
