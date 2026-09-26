@@ -1,0 +1,8 @@
+{
+  "TaskName": "Resting state",
+  "SamplingFrequency": 5000.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 66
+}
