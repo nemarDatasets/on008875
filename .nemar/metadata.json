@@ -1,29 +1,71 @@
 {
   "version": "2.0",
-  "dataset_id": "on008875",
-  "source": "openneuro",
-  "source_id": "ds008875",
+  "pipeline_stage": "validated",
   "title": "Resting-state EEG in Parkinson's disease and controls",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Simin J. Visser": {},
     "Nandakumar S. Narayanan": {},
     "Ergun Y. Uc": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008875.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008875",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008875",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.1",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.34 GB (757 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains resting-state EEG recordings from individuals with Parkinson's disease (PD), healthy controls, and PD patients treated with deep brain stimulation (DBS). Data are organized according to the BIDS standard, with recordings stored in BrainVision Core Data Format under a single resting-state task.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "6e497d04ba68fd220e9c707179d860671d44e73a8277520f9a94084dbd11bb2f"
 }
