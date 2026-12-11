@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008875-blue)](https://doi.org/10.82901/nemar.on008875)
+
 Resting-state EEG in Parkinson's disease and controls
 
 This dataset contains resting-state EEG recordings organized according to BIDS.
