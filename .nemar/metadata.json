@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state EEG in Parkinson's disease and controls",
+  "description": "This dataset contains resting-state EEG recordings from individuals with Parkinson's disease, healthy controls, and a group of Parkinson's patients with deep brain stimulation (DBS). Data are organized according to BIDS and stored in BrainVision Core Data Format. It supports investigation of resting-state neural activity differences associated with Parkinson's disease and DBS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,47 +10,12 @@
     "Nandakumar S. Narayanan": {},
     "Ergun Y. Uc": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008875.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008875",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008875",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "9.34 GB (757 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "This dataset contains resting-state EEG recordings from individuals with Parkinson's disease (PD), healthy controls, and PD patients treated with deep brain stimulation (DBS). Data are organized according to the BIDS standard, with recordings stored in BrainVision Core Data Format under a single resting-state task.",
   "keywords": [
     {
       "term": "EEG"
     },
     {
-      "term": "resting state"
+      "term": "resting-state"
     },
     {
       "term": "Parkinson Disease",
@@ -62,10 +28,42 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "healthy controls"
     }
   ],
-  "source_hash": "6e497d04ba68fd220e9c707179d860671d44e73a8277520f9a94084dbd11bb2f"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/on008875",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008875",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008875.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "9.34 GB (757 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "fae844d7d9d04b798c87ec28d7bfc7c430b685a48f1df19201238f4a55671c3d"
 }
